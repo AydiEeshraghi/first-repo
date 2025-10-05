@@ -32,3 +32,4 @@ first , second, *others = numbers
 print(first)
 print(second)
 print(others)
+print('code from aysan')
